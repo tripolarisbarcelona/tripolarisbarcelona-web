@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tripolaris | Coctelería de Autor y Música en Vivo en Les Corts, Barcelona</title>
+<meta name="description" content="Tripolaris: coctelería de autor y música en vivo en Les Corts, Barcelona. Carrer de Joan Güell 150.">
+<link rel="canonical" href="https://tripolarisbarcelona.com/">
+<meta property="og:title" content="Tripolaris | Creative Drinks · Cultural Vibes">
+<meta property="og:description" content="Coctelería de autor en Les Corts, Barcelona.">
+<meta property="og:image" content="https://tripolarisbarcelona.com/assets/13-linvisible.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"Tripolaris","url":"https://tripolarisbarcelona.com/","telephone":"+34656872209","priceRange":"€€","servesCuisine":["Coctelería de autor","Mixología","Cócteles clásicos y creativos"],"address":{"@type":"PostalAddress","streetAddress":"Carrer de Joan Güell 150","addressLocality":"Barcelona","postalCode":"08028","addressCountry":"ES"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"16:30","closes":"01:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"16:30","closes":"02:30"}],"sameAs":["https://www.instagram.com/tripolaris_bcn/","https://www.facebook.com/TripolarisBarcelona"]}
+</script>
+<style>
+:root{--bg:#0b0908;--panel:#14100d;--ink:#f3ead9;--muted:#b8a88f;--gold:#c9a45c;--line:#2b2118}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#0b0908e6,#0b090800);z-index:10}
+.logo{letter-spacing:.35em;font-size:15px}.logo b{color:var(--gold);font-weight:normal}
+nav{display:flex;gap:26px;font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+.lang button{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0 2px}
+.lang button.on{color:var(--gold)}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 6vw 70px;background:linear-gradient(#0b090899,#0b0908 92%),url('assets/13-linvisible.webp') center 30%/cover}
+.hero h1{font-size:clamp(44px,9vw,104px);letter-spacing:.22em;font-weight:normal}
+.hero h1 span{color:var(--gold)}
+.hero p.tag{font-family:Helvetica,Arial,sans-serif;letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold);margin:18px 0 10px}
+.hero p.sub{color:var(--muted);font-style:italic;font-size:19px}
+.btn{display:inline-block;margin-top:34px;padding:14px 34px;border:1px solid var(--gold);color:var(--gold);font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase}
+.btn:hover{background:var(--gold);color:#14100d}
+section{padding:96px 6vw;max-width:1240px;margin:auto}
+.kicker{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);text-align:center}
+h2{font-size:clamp(32px,5vw,52px);font-weight:normal;text-align:center;margin:14px 0 22px}
+.lead{max-width:720px;margin:auto;text-align:center;color:var(--muted);font-size:18px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.pillar{background:var(--panel);border:1px solid var(--line);padding:36px 28px;text-align:center}
+.pillar h3{font-weight:normal;font-size:24px;color:var(--gold);margin-bottom:12px}
+.pillar p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+figure{position:relative;overflow:hidden;background:var(--panel)}
+figure img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;transition:transform .8s}
+figure:hover img{transform:scale(1.04)}
+figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 18px;background:linear-gradient(transparent,#000d);font-size:21px;letter-spacing:.04em}
+figcaption small{display:block;font-family:Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase;margin-bottom:4px}
+.menus{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:50px}
+.contact div{background:var(--panel);border:1px solid var(--line);padding:36px}
+.contact h3{color:var(--gold);font-weight:normal;font-size:24px;margin-bottom:16px}
+.contact p{color:var(--muted);margin-bottom:8px}
+.contact a{color:var(--ink);border-bottom:1px solid var(--gold)}
+footer{padding:44px 6vw;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+footer a{color:var(--gold)}
+@media(max-width:820px){nav .hide{display:none}.pillars,.gallery,.contact{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}header{padding:16px 5vw}nav{gap:14px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#">TRIP<b>Δ</b>LARIS</a>
+<nav>
+<a class="hide" href="#nosotros" data-i="about">Sobre Nosotros</a>
+<a class="hide" href="#galeria" data-i="gallery">Galería</a>
+<a href="#carta" data-i="menu">La Carta</a>
+<a href="#contacto" data-i="contact">Contacto</a>
+<span class="lang"><button data-l="es" class="on">ES</button>·<button data-l="ca">CA</button>·<button data-l="en">EN</button></span>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>TRIP<span>Δ</span>LARIS</h1>
+<p class="tag">Creative Drinks | Cultural Vibes</p>
+<p class="sub" data-i="sub">Coctelería de autor en Les Corts, Barcelona</p>
+<a class="btn" href="#carta" data-i="seeMenu">Ver la Carta</a>
+</div>
+</div>
+
+<section id="nosotros">
+<p class="kicker" data-i="about">Sobre Nosotros</p>
+<h2 data-i="souls">Un bar con tres almas</h2>
+<p class="lead" data-i="story">Tripolaris, porque representa a 3 amigos. La polaridad indica la distribución desigual de las cargas eléctricas, algo que representa nuestras personalidades. También puede referirse a la estrella del norte llamada Polaris, la estrella más brillante del hemisferio norte de la Tierra.</p>
+<div class="pillars">
+<div class="pillar"><h3 data-i="p1t">Mixología</h3><p data-i="p1">Cócteles creativos preparados con técnica, color y personalidad.</p></div>
+<div class="pillar"><h3 data-i="p2t">Música en Vivo</h3><p data-i="p2">Sesiones y noches culturales para quedarse un rato más.</p></div>
+<div class="pillar"><h3 data-i="p3t">Cultura</h3><p data-i="p3">Un punto de encuentro cercano en el barrio de Les Corts.</p></div>
+</div>
+</section>
+
+<section id="galeria">
+<p class="kicker" data-i="moments">Momentos Tripolaris</p>
+<h2 data-i="gallery">Galería</h2>
+<div class="gallery" id="grid"></div>
+</section>
+
+<section id="carta">
+<p class="kicker" data-i="menu">La Carta</p>
+<h2 data-i="menuTitle">Cócteles de autor</h2>
+<p class="lead" data-i="menuLead">La carta completa, en tu idioma.</p>
+<div class="menus">
+<a class="btn" href="cartas/carta-es.pdf" target="_blank" rel="noopener">Carta · Español</a>
+<a class="btn" href="cartas/carta-ca.pdf" target="_blank" rel="noopener">Carta · Català</a>
+<a class="btn" href="cartas/carta-en.pdf" target="_blank" rel="noopener">Menu · English</a>
+</div>
+</section>
+
+<section id="contacto">
+<p class="kicker" data-i="contact">Contacto</p>
+<h2 data-i="find">Encuéntranos</h2>
+<div class="contact">
+<div>
+<h3>Tripolaris</h3>
+<p>Carrer de Joan Güell 150<br>Les Corts, 08028 Barcelona</p>
+<p><a href="tel:+34656872209">+34 656 872 209</a></p>
+<p><a href="https://wa.me/34656872209" target="_blank" rel="noopener">WhatsApp</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=Tripolaris+Carrer+de+Joan+G%C3%BCell+150+Barcelona" target="_blank" rel="noopener">Google Maps</a></p>
+<p><a href="https://www.instagram.com/tripolaris_bcn/" target="_blank" rel="noopener">Instagram @tripolaris_bcn</a> ·
+<a href="https://www.facebook.com/TripolarisBarcelona" target="_blank" rel="noopener">Facebook</a></p>
+</div>
+<div>
+<h3 data-i="hours">Horario</h3>
+<p data-i="h1">Lunes a jueves · 16:30 – 01:00</p>
+<p data-i="h2">Viernes y sábado · 16:30 – 02:30</p>
+<p data-i="h3">Domingo · Cerrado</p>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Tripolaris · Les Corts, Barcelona · <a href="https://www.instagram.com/tripolaris_bcn/" target="_blank" rel="noopener">@tripolaris_bcn</a></footer>
+
+<script>
+const cocktails=[
+["01-nectar-can-busquets","Néctar Can Busquets"],["02-vendimia-perdida","Vendimia Perdida"],
+["03-manzana-discordia","Manzana Discordia"],["04-nectar-can-deu","Néctar Can Deu"],
+["05-esquizofrenia-urbanistica","Esquizofrenia Urbanística"],["06-la-riqueza","La Riqueza"],
+["07-cimientos-de-sangre","Cimientos de Sangre"],["08-diva-diagonal","Diva Diagonal"],
+["09-nectar-de-pedralbes","Néctar de Pedralbes"],["10-el-desengano","El Desengaño"],
+["11-tamarita-chili-peppers","Tamarita Chili Peppers"],["12-dama-rose","Dama Rose"],
+["13-linvisible","L'Invisible"]];
+document.getElementById('grid').innerHTML=cocktails.map((c,i)=>
+`<figure><img src="assets/${c[0]}.webp" alt="${c[1]} — Tripolaris" loading="lazy"><figcaption><small>${String(i+1).padStart(2,'0')} / 13</small>${c[1]}</figcaption></figure>`).join('');
+const T={
+es:{about:"Sobre Nosotros",gallery:"Galería",menu:"La Carta",contact:"Contacto",sub:"Coctelería de autor en Les Corts, Barcelona",seeMenu:"Ver la Carta",souls:"Un bar con tres almas",story:"Tripolaris, porque representa a 3 amigos. La polaridad indica la distribución desigual de las cargas eléctricas, algo que representa nuestras personalidades. También puede referirse a la estrella del norte llamada Polaris, la estrella más brillante del hemisferio norte de la Tierra.",p1t:"Mixología",p1:"Cócteles creativos preparados con técnica, color y personalidad.",p2t:"Música en Vivo",p2:"Sesiones y noches culturales para quedarse un rato más.",p3t:"Cultura",p3:"Un punto de encuentro cercano en el barrio de Les Corts.",moments:"Momentos Tripolaris",menuTitle:"Cócteles de autor",menuLead:"La carta completa, en tu idioma.",find:"Encuéntranos",hours:"Horario",h1:"Lunes a jueves · 16:30 – 01:00",h2:"Viernes y sábado · 16:30 – 02:30",h3:"Domingo · Cerrado"},
+ca:{about:"Sobre Nosaltres",gallery:"Galeria",menu:"La Carta",contact:"Contacte",sub:"Cocteleria d'autor a les Corts, Barcelona",seeMenu:"Veure la Carta",souls:"Un bar amb tres ànimes",story:"Tripolaris, perquè representa 3 amics. La polaritat indica la distribució desigual de les càrregues elèctriques, una cosa que representa les nostres personalitats. També pot referir-se a l'estrella del nord anomenada Polaris, l'estrella més brillant de l'hemisferi nord de la Terra.",p1t:"Mixologia",p1:"Còctels creatius preparats amb tècnica, color i personalitat.",p2t:"Música en Viu",p2:"Sessions i nits culturals per quedar-se una estona més.",p3t:"Cultura",p3:"Un punt de trobada proper al barri de les Corts.",moments:"Moments Tripolaris",menuTitle:"Còctels d'autor",menuLead:"La carta completa, en el teu idioma.",find:"Troba'ns",hours:"Horari",h1:"Dilluns a dijous · 16:30 – 01:00",h2:"Divendres i dissabte · 16:30 – 02:30",h3:"Diumenge · Tancat"},
+en:{about:"About Us",gallery:"Gallery",menu:"Menu",contact:"Contact",sub:"Signature cocktail bar in Les Corts, Barcelona",seeMenu:"See the Menu",souls:"A bar with three souls",story:"Tripolaris, because it represents 3 friends. Polarity is the unequal distribution of electric charges, something that mirrors our personalities. It can also refer to the north star called Polaris, the brightest star in Earth's northern hemisphere.",p1t:"Mixology",p1:"Creative cocktails made with technique, colour and personality.",p2t:"Live Music",p2:"Sessions and cultural nights worth staying for.",p3t:"Culture",p3:"A close-knit meeting point in the Les Corts neighbourhood.",moments:"Tripolaris Moments",menuTitle:"Signature cocktails",menuLead:"The full menu, in your language.",find:"Find us",hours:"Opening hours",h1:"Monday to Thursday · 16:30 – 01:00",h2:"Friday and Saturday · 16:30 – 02:30",h3:"Sunday · Closed"}};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
+document.documentElement.lang=b.dataset.l;
+document.querySelectorAll('[data-i]').forEach(el=>{const v=T[b.dataset.l][el.dataset.i];if(v)el.textContent=v;});});
+</script>
+</body>
+</html>
